@@ -1,0 +1,16 @@
+{
+	"id": "jimbostuck",
+	"name": "Jimbostuck",
+	"display_name": "Jimbostuck",
+	"author": ["bakshotMaxx"],
+	"description": "A Series of Homestuck Resprites",
+	"prefix": "js",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "4be14e",
+	"badge_text_colour": "ebf2eb",
+	"version": "0.1",
+	"dependencies": [
+		"Steamodded (>=1.*)"
+	]
+}
